@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyAI | Copilot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg></div>
+            <h1>SupplyAI</h1>
+        </div>
+        
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                Dashboard
+            </a>
+            <a href="disruptions.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>
+                Disruptions
+            </a>
+            <a href="cascade.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                Cascade Prediction
+            </a>
+            <a href="routes.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                Route Optimization
+            </a>
+            <a href="copilot.html" class="nav-item active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                AI Copilot
+            </a>
+        </nav>
+        <div class="sidebar-footer">Real-time supply chain intelligence powered by AI</div>
+    </aside>
+
+    <main class="main-content">
+        <div class="copilot-container">
+            <div class="page-header" style="margin-bottom: 0;">
+                <h2>AI Copilot</h2>
+                <p>Ask questions about your supply chain, get AI-powered insights</p>
+            </div>
+
+            <div class="chat-window">
+                <div class="chat-bubble chat-ai">
+                    Hi! I'm your AI supply chain copilot. I can help you analyze shipments, predict disruptions, optimize routes, and answer questions about your supply chain. What would you like to know?
+                    <span class="chat-time">1:06:03 am</span>
+                </div>
+            </div>
+
+            <!-- Pre-populated Prompts -->
+            <div class="prompt-chips">
+                <button class="chip"><span>✧</span> What shipments are at risk?</button>
+                <button class="chip"><span>✧</span> Show me cascade impacts</button>
+                <button class="chip"><span>✧</span> Recommend best route for SHP-001</button>
+                <button class="chip"><span>✧</span> Analyze disruption patterns</button>
+            </div>
+
+            <!-- Input Box -->
+            <div class="input-box">
+                <input type="text" placeholder="Ask me anything about your supply chain...">
+                <button class="send-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"></path><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

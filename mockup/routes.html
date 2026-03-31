@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyAI | Route Optimization</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg></div>
+            <h1>SupplyAI</h1>
+        </div>
+        
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                Dashboard
+            </a>
+            <a href="disruptions.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>
+                Disruptions
+            </a>
+            <a href="cascade.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                Cascade Prediction
+            </a>
+            <a href="routes.html" class="nav-item active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                Route Optimization
+            </a>
+            <a href="copilot.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                AI Copilot
+            </a>
+        </nav>
+        <div class="sidebar-footer">Real-time supply chain intelligence powered by AI</div>
+    </aside>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h2>Route Optimization</h2>
+            <p>Compare alternative routes and their trade-offs</p>
+        </div>
+
+        <div class="routes-list">
+            <div class="route-card">
+                <div class="route-header">
+                    <h3>Current Route (Shanghai &rarr; LA)</h3>
+                    <svg style="margin-left:auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+                <div class="route-stats">
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg> Cost</span>
+                        <strong>$8,500</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Duration</span>
+                        <strong>12 days</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline></svg> Risk Score</span>
+                        <strong class="red">68%</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg> Distance</span>
+                        <strong>7285 nm</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card recommended">
+                <div class="route-header">
+                    <h3>Cost-Optimized Alternative</h3>
+                    <span class="badge">Recommended</span>
+                    <svg style="margin-left:auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+                <div class="route-stats">
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg> Cost</span>
+                        <strong>$6,200</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Duration</span>
+                        <strong>14.5 days</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline></svg> Risk Score</span>
+                        <strong class="yellow">45%</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg> Distance</span>
+                        <strong>8120 nm</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-header">
+                    <h3>Speed-Optimized Alternative</h3>
+                    <svg style="margin-left:auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+                <div class="route-stats">
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg> Cost</span>
+                        <strong>$12,800</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Duration</span>
+                        <strong>10.5 days</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline></svg> Risk Score</span>
+                        <strong class="red">72%</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg> Distance</span>
+                        <strong>6950 nm</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-header">
+                    <h3>Risk-Minimized Route</h3>
+                    <svg style="margin-left:auto" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </div>
+                <div class="route-stats">
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg> Cost</span>
+                        <strong>$9,100</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Duration</span>
+                        <strong>13.2 days</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline></svg> Risk Score</span>
+                        <strong class="green">28%</strong>
+                    </div>
+                    <div class="stat-col">
+                        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg> Distance</span>
+                        <strong>7820 nm</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ai-recommendation">
+                <h4>AI Recommendation</h4>
+                <p>Based on current conditions, the Cost-Optimized Alternative offers the best value with a 27% cost savings and manageable 14.5-day transit time. Weather patterns suggest this route will avoid disruptions in the Indian Ocean.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupplyAI | Disruptions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg></div>
+            <h1>SupplyAI</h1>
+        </div>
+        
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                Dashboard
+            </a>
+            <a href="disruptions.html" class="nav-item active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path></svg>
+                Disruptions
+            </a>
+            <a href="cascade.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                Cascade Prediction
+            </a>
+            <a href="routes.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                Route Optimization
+            </a>
+            <a href="copilot.html" class="nav-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                AI Copilot
+            </a>
+        </nav>
+        <div class="sidebar-footer">Real-time supply chain intelligence powered by AI</div>
+    </aside>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h2>Disruption Detection</h2>
+            <p>Real-time alerts and disruption analysis across your supply chain</p>
+            <div style="display:flex; gap:10px; margin-top:20px;">
+                <button class="chip" style="background:var(--orange); color:white; border-color:var(--orange); padding:8px 16px;">All</button>
+                <button class="chip" style="padding:8px 16px;">High</button>
+                <button class="chip" style="padding:8px 16px;">Medium</button>
+                <button class="chip" style="padding:8px 16px;">Low</button>
+            </div>
+        </div>
+
+        <div class="alerts-list">
+            <div class="panel border-left-red" style="border-left: 3px solid var(--red);">
+                <div style="display:flex; justify-content:space-between;">
+                    <h4>Severe Storm in Indian Ocean</h4>
+                    <span class="badge" style="background:rgba(239,68,68,0.2); color:var(--red);">High</span>
+                </div>
+                <p style="color:var(--text-muted); margin-bottom: 24px;">Category 4 cyclone approaching shipping lanes between Singapore and Dubai</p>
+                <div style="display:flex; justify-content:space-between; margin-bottom: 20px;">
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Affected Shipments</span><br><strong style="font-size:18px; color:var(--red);">3</strong></div>
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Source</span><br><strong style="font-size:14px;">NOAA Weather Service</strong></div>
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Reported</span><br><strong style="font-size:14px;">2024-04-08 14:32</strong></div>
+                </div>
+                <div class="alert-item action">
+                    <strong>Recommended Action:</strong> Recommend rerouting via alternative routes
+                </div>
+            </div>
+
+            <div class="panel border-left-red" style="border-left: 3px solid var(--red);">
+                <div style="display:flex; justify-content:space-between;">
+                    <h4>Port Strike at Rotterdam</h4>
+                    <span class="badge" style="background:rgba(239,68,68,0.2); color:var(--red);">High</span>
+                </div>
+                <p style="color:var(--text-muted); margin-bottom: 24px;">Labor dispute has suspended cargo operations at Rotterdam Port</p>
+                <div style="display:flex; justify-content:space-between; margin-bottom: 20px;">
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Affected Shipments</span><br><strong style="font-size:18px; color:var(--red);">5</strong></div>
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Source</span><br><strong style="font-size:14px;">Port Authority</strong></div>
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Reported</span><br><strong style="font-size:14px;">2024-04-08 12:15</strong></div>
+                </div>
+                <div class="alert-item action">
+                    <strong>Recommended Action:</strong> Divert shipments to Hamburg or Antwerp
+                </div>
+            </div>
+
+            <div class="panel border-left-yellow" style="border-left: 3px solid var(--yellow);">
+                <div style="display:flex; justify-content:space-between;">
+                    <h4>Vessel Delay - MSC Gülsün</h4>
+                    <span class="badge" style="background:rgba(245,158,11,0.2); color:var(--yellow);">Medium</span>
+                </div>
+                <p style="color:var(--text-muted); margin-bottom: 24px;">Engine trouble reported, estimated delay of 24-48 hours</p>
+                <div style="display:flex; justify-content:space-between; margin-bottom: 20px;">
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Affected Shipments</span><br><strong style="font-size:18px; color:var(--yellow);">2</strong></div>
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Source</span><br><strong style="font-size:14px;">MSC Fleet Management</strong></div>
+                    <div><span style="font-size:11px; color:var(--text-muted); text-transform:uppercase;">Reported</span><br><strong style="font-size:14px;">2024-04-08 10:47</strong></div>
+                </div>
+                <div class="alert-item action" style="border-color: var(--yellow);">
+                    <strong>Recommended Action:</strong> Update ETAs and notify consignees
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
